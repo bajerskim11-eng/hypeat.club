@@ -6,6 +6,7 @@ import { useGuide } from "@/lib/store";
 import { Button } from "@/components/ui/button";
 import { QrImg } from "@/components/qr-img";
 import { spotQrValue } from "@/lib/qr";
+import { MissionsPilot } from "@/components/missions-pilot";
 import { ClubHeader } from "@/components/club-header";
 
 const GUIDES: AgentId[] = ["hopla", "podciep", "fachura", "hanys", "skarbnik"];
@@ -47,6 +48,8 @@ export function LandingPage() {
         </div>
       </section>
 
+      <MissionsPilot />
+
       <section className="mt-10 flex justify-center gap-2 sm:gap-4">
         {GUIDES.map((id) => (
           <button
@@ -83,7 +86,7 @@ export function LandingPage() {
       <section className="mt-14 surface p-6">
         <h2 className="font-display text-2xl">Nie budujemy drugiego Instagrama</h2>
         <p className="mt-2 max-w-xl text-base text-muted-foreground">
-          Instagram i Google Maps są od oznaczania lokalu i zasięgu. Cashback za zdjęcie, film i opinię musi być w klubie — tam widać innych członków i tam schodzą punkty na darmowy posiłek.
+          W klubie można otrzymać benefit za wizytę, prywatny feedback lub oznaczoną współpracę na Instagramie. Opinie i zdjęcia w Google Maps są niezależne od nagród.
         </p>
         <Button className="mt-4" variant="secondary" onClick={() => void navigate({ to: "/tablica" })}>
           Zobacz tablicę
